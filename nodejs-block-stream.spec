@@ -2,7 +2,7 @@
 Summary:	A stream of blocks
 Name:		nodejs-%{pkg}
 Version:	0.0.7
-Release:	1
+Release:	2
 License:	MIT
 Group:		Development/Libraries
 Source0:	http://registry.npmjs.org/%{pkg}/-/%{pkg}-%{version}.tgz
