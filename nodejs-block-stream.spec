@@ -1,12 +1,12 @@
 %define		pkg	block-stream
 Summary:	A stream of blocks
 Name:		nodejs-%{pkg}
-Version:	0.0.7
-Release:	2
+Version:	0.0.9
+Release:	1
 License:	MIT
 Group:		Development/Libraries
 Source0:	http://registry.npmjs.org/%{pkg}/-/%{pkg}-%{version}.tgz
-# Source0-md5:	c66aaa2227abec6daa6ff8a155b59294
+# Source0-md5:	22165367a02175eeb60400f7ae292c4d
 URL:		https://github.com/isaacs/block-stream
 BuildRequires:	rpmbuild(macros) >= 1.634
 Requires:	nodejs >= 0.5.8
